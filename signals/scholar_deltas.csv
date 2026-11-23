@@ -1,1 +1,116 @@
 date,leader_id,name,citations,h_index,source_url,notes
+2026-11-23,abigail-jacobs,Abigail Jacobs,2826,33,https://www.semanticscholar.org/author/33370964,ok
+2026-11-23,alice-zhang,Alice Zhang,443,9,https://www.semanticscholar.org/author/38385142,ok
+2026-11-23,ana-maria-rey,Ana Maria Rey,14325,60,https://www.semanticscholar.org/author/3383367,ok
+2026-11-23,andrea-ghez,Andrea Ghez,16367,63,https://www.semanticscholar.org/author/4850757,ok
+2026-11-23,angela-saini,Angela Saini,,,,lookup_error: http_429
+2026-11-23,anima-anandkumar,Anima Anandkumar,,,,lookup_error: http_429
+2026-11-23,anne-e-carpenter,Anne E. Carpenter,,,,lookup_error: http_429
+2026-11-23,aviv-regev,Aviv Regev,221719,214,https://www.semanticscholar.org/author/144416712,ok
+2026-11-23,ayanna-howard,Ayanna Howard,,,,lookup_error: http_429
+2026-11-23,barbara-grosz,Barbara Grosz,19098,44,https://www.semanticscholar.org/author/1692242,ok
+2026-11-23,been-kim,Been Kim,,,,lookup_error: http_429
+2026-11-23,bindu-reddy,Bindu Reddy,190,2,https://www.semanticscholar.org/author/50114704,ok
+2026-11-23,carolyn-bertozzi,Carolyn Bertozzi,80143,136,https://www.semanticscholar.org/author/4236727,ok
+2026-11-23,cassie-kozyrkov,Cassie Kozyrkov,134,2,https://www.semanticscholar.org/author/146980566,ok
+2026-11-23,celeste-kidd,Celeste Kidd,3425,18,https://www.semanticscholar.org/author/144584048,ok
+2026-11-23,chelsea-finn,Chelsea Finn,132618,125,https://www.semanticscholar.org/author/46881670,ok
+2026-11-23,christina-agapakis,Christina Agapakis,1316,15,https://www.semanticscholar.org/author/3532025,ok
+2026-11-23,christina-smolke,Christina Smolke,10817,53,https://www.semanticscholar.org/author/2999817,ok
+2026-11-23,cornelia-bargmann,Cornelia Bargmann,48508,113,https://www.semanticscholar.org/author/3912040,ok
+2026-11-23,cynthia-breazeal,Cynthia Breazeal,30655,90,https://www.semanticscholar.org/author/1711777,ok
+2026-11-23,cynthia-rudin,Cynthia Rudin,33494,63,https://www.semanticscholar.org/author/48395540,ok
+2026-11-23,danica-kragic,Danica Kragic,21115,72,https://www.semanticscholar.org/author/1731490,ok
+2026-11-23,daniela-amodei,Daniela Amodei,,,,lookup_error: http_429
+2026-11-23,daniela-rus,Daniela Rus,79361,139,https://www.semanticscholar.org/author/145944286,ok
+2026-11-23,daphne-koller,Daphne Koller,89886,129,https://www.semanticscholar.org/author/1736370,ok
+2026-11-23,dawn-song,Dawn Song,,,,lookup_error: http_429
+2026-11-23,deborah-raji,Deborah Raji,10554,28,https://www.semanticscholar.org/author/81316798,ok
+2026-11-23,devi-sridhar,Devi Sridhar,,,,lookup_error: http_429
+2026-11-23,diyi-yang,Diyi Yang,,,,lookup_error: http_429
+2026-11-23,doina-precup,Doina Precup,38034,68,https://www.semanticscholar.org/author/144368601,ok
+2026-11-23,emily-bender,Emily Bender,16529,31,https://www.semanticscholar.org/author/2471699,ok
+2026-11-23,emmanuelle-charpentier,Emmanuelle Charpentier,26920,21,https://www.semanticscholar.org/author/4698446,ok
+2026-11-23,fei-fei-li,Fei-Fei Li,,,,lookup_error: http_429
+2026-11-23,fei-xia,Fei Xia,379,8,https://www.semanticscholar.org/author/37670598,ok
+2026-11-23,finale-doshi-velez,Finale Doshi-Velez,20317,58,https://www.semanticscholar.org/author/1388372395,ok
+2026-11-23,gagandeep-kang,Gagandeep Kang,,,,lookup_error: http_429
+2026-11-23,geetha-manjunath,Geetha Manjunath,510,10,https://www.semanticscholar.org/author/144476768,ok
+2026-11-23,gwynne-shotwell,Gwynne Shotwell,13,3,https://www.semanticscholar.org/author/96114317,low_confidence
+2026-11-23,hayat-sindi,Hayat Sindi,1388,3,https://www.semanticscholar.org/author/47529003,ok
+2026-11-23,hima-lakkaraju,Hima Lakkaraju,11782,50,https://www.semanticscholar.org/author/1892673,ok
+2026-11-23,huda-zoghbi,Huda Zoghbi,73998,137,https://www.semanticscholar.org/author/144741628,ok
+2026-11-23,jaime-teevan,Jaime Teevan,,,,lookup_error: http_429
+2026-11-23,jayshree-ullal,Jayshree Ullal,,,,no_match
+2026-11-23,jennifer-doudna,Jennifer Doudna,110482,144,https://www.semanticscholar.org/author/4448238,ok
+2026-11-23,jess-mega,Jess Mega,,,,no_match
+2026-11-23,jianying-hu,Jianying Hu,,,,lookup_error: http_429
+2026-11-23,joanna-bryson,Joanna Bryson,9210,36,https://www.semanticscholar.org/author/145315445,ok
+2026-11-23,joelle-pineau,Joelle Pineau,1301,13,https://www.semanticscholar.org/author/145134884,ok
+2026-11-23,jolle-barral,Joëlle Barral,18692,23,https://www.semanticscholar.org/author/2269147696,ok
+2026-11-23,joy-buolamwini,Joy Buolamwini,7515,9,https://www.semanticscholar.org/author/38222513,ok
+2026-11-23,jyoti-joshi,Jyoti Joshi,1072,14,https://www.semanticscholar.org/author/2056083538,ok
+2026-11-23,kamakshi-sivaramakrishnan,Kamakshi Sivaramakrishnan,121,5,https://www.semanticscholar.org/author/39091119,ok
+2026-11-23,katalin-kariko,Katalin Karikó,,,,lookup_error: http_429
+2026-11-23,kate-crawford,Kate Crawford,,,,lookup_error: http_429
+2026-11-23,katherine-gorman,Katherine Gorman,95,5,https://www.semanticscholar.org/author/2048071246,low_confidence
+2026-11-23,kiran-mazumdar-shaw,Kiran Mazumdar-Shaw,132,6,https://www.semanticscholar.org/author/1421992434,ok
+2026-11-23,krista-donaldson,Krista Donaldson,712,13,https://www.semanticscholar.org/author/29446588,ok
+2026-11-23,lakshmi-kalyani-chinthala,Lakshmi Kalyani Chinthala,22,2,https://www.semanticscholar.org/author/2361299890,low_confidence
+2026-11-23,lila-ibrahim,Lila Ibrahim,129,3,https://www.semanticscholar.org/author/2309477701,ok
+2026-11-23,lisa-su,Lisa Su,,,,lookup_error: http_429
+2026-11-23,lucy-jones,Lucy Jones,410,13,https://www.semanticscholar.org/author/29074983,ok
+2026-11-23,lucy-vasserman,Lucy Vasserman,6032,12,https://www.semanticscholar.org/author/145177877,ok
+2026-11-23,maja-pantic,Maja Pantić,45184,100,https://www.semanticscholar.org/author/145387780,ok
+2026-11-23,manuela-veloso,Manuela Veloso,,,,lookup_error: http_429
+2026-11-23,maria-florina-balcan,Maria-Florina Balcan,10919,57,https://www.semanticscholar.org/author/1745410,ok
+2026-11-23,marzyeh-ghassemi,Marzyeh Ghassemi,28183,69,https://www.semanticscholar.org/author/2804918,ok
+2026-11-23,may-britt-moser,May-Britt Moser,43487,80,https://www.semanticscholar.org/author/37661215,ok
+2026-11-23,meenal-gupta-noor-fatma-sheetal-tarkas,"Meenal Gupta, Noor Fatma & Sheetal Tarkas",,,,no_match
+2026-11-23,michelle-simmons,Michelle Simmons,12270,53,https://www.semanticscholar.org/author/34735201,ok
+2026-11-23,mihaela-van-der-schaar,Mihaela van der Schaar,37105,88,https://www.semanticscholar.org/author/147624263,ok
+2026-11-23,mira-murati,Mira Murati,46894,7,https://www.semanticscholar.org/author/2117715631,ok
+2026-11-23,mirella-lapata,Mirella Lapata,32469,88,https://www.semanticscholar.org/author/1747893,ok
+2026-11-23,molly-stevens,Molly Stevens,,,,lookup_error: http_429
+2026-11-23,muthayya-vanitha,Muthayya Vanitha,,,,no_match
+2026-11-23,nancy-kanwisher,Nancy Kanwisher,62272,110,https://www.semanticscholar.org/author/1931482,ok
+2026-11-23,niki-parmar,Niki Parmar,216128,22,https://www.semanticscholar.org/author/3877127,ok
+2026-11-23,olga-russakovsky,Olga Russakovsky,54015,42,https://www.semanticscholar.org/author/2192178,ok
+2026-11-23,pardis-sabeti,Pardis Sabeti,53333,90,https://www.semanticscholar.org/author/2138522,ok
+2026-11-23,pilar-manchon,Pilar Manchón,118,7,https://www.semanticscholar.org/author/72891413,ok
+2026-11-23,poppy-crum,Poppy Crum,353,8,https://www.semanticscholar.org/author/3422944,ok
+2026-11-23,priscilla-chan,Priscilla Chan,,,,lookup_error: http_429
+2026-11-23,rachel-haurwitz,Rachel Haurwitz,,,,lookup_error: http_429
+2026-11-23,raia-hadsell,Raia Hadsell,54546,52,https://www.semanticscholar.org/author/2315504,ok
+2026-11-23,rana-el-kaliouby,Rana el Kaliouby,,,,lookup_error: http_429
+2026-11-23,raquel-urtasun,Raquel Urtasun,82671,117,https://www.semanticscholar.org/author/2422559,ok
+2026-11-23,rediet-abebe,Rediet Abebe,2917,21,https://www.semanticscholar.org/author/5651696,ok
+2026-11-23,regina-barzilay,Regina Barzilay,46161,108,https://www.semanticscholar.org/author/1741283,ok
+2026-11-23,ritu-karidhal-srivastava,Ritu Karidhal Srivastava,,,,no_match
+2026-11-23,ritwika-chowdhury,Ritwika Chowdhury,24,1,https://www.semanticscholar.org/author/2394696542,low_confidence
+2026-11-23,rosalind-picard,Rosalind Picard,1100,13,https://www.semanticscholar.org/author/2134112430,ok
+2026-11-23,ruchi-gupta,Dr. Ruchi Gupta,31,1,https://www.semanticscholar.org/author/2092334184,low_confidence
+2026-11-23,rumman-chowdhury,Rumman Chowdhury,405,6,https://www.semanticscholar.org/author/121269915,ok
+2026-11-23,safra-catz,Safra Catz,,,,no_match
+2026-11-23,samantha-cristoforetti,Samantha Cristoforetti,184,6,https://www.semanticscholar.org/author/10760024,ok
+2026-11-23,sara-hooker,Sara Hooker,,,,lookup_error: http_429
+2026-11-23,sara-seager,Sara Seager,,,,lookup_error: http_429
+2026-11-23,sarah-chen,Sarah Chen,390,11,https://www.semanticscholar.org/author/2107969016,ok
+2026-11-23,sarah-teichmann,Sarah Teichmann,79481,129,https://www.semanticscholar.org/author/3334474,ok
+2026-11-23,sasha-luccioni,Sasha Luccioni,8916,25,https://www.semanticscholar.org/author/2993731,ok
+2026-11-23,sharon-li,Sharon Li,,,,lookup_error: http_429
+2026-11-23,shirley-ho,Shirley Ho,5844,39,https://www.semanticscholar.org/author/15788018,ok
+2026-11-23,shubha-tole,Shubha Tole,5235,41,https://www.semanticscholar.org/author/6484746,ok
+2026-11-23,suchi-saria,Suchi Saria,13299,49,https://www.semanticscholar.org/author/1932128,ok
+2026-11-23,sunita-sarawagi,Sunita Sarawagi,14419,54,https://www.semanticscholar.org/author/1770124,ok
+2026-11-23,swati-mohan,Swati Mohan,651,14,https://www.semanticscholar.org/author/46944069,ok
+2026-11-23,tessy-thomas,Dr. Tessy Thomas,,,,no_match
+2026-11-23,timnit-gebru,Timnit Gebru,27995,19,https://www.semanticscholar.org/author/2076288,ok
+2026-11-23,tina-eliassi-rad,Tina Eliassi-Rad,13404,43,https://www.semanticscholar.org/author/1397398770,ok
+2026-11-23,tu-youyou,Tu Youyou,303,9,https://www.semanticscholar.org/author/13814887,ok
+2026-11-23,usha-rengaraju,Usha Rengaraju,1,1,https://www.semanticscholar.org/author/2374663783,low_confidence
+2026-11-23,virginia-dignum,Virginia Dignum,3531,26,https://www.semanticscholar.org/author/71343039,ok
+2026-11-23,yamuna-krishnan,Yamuna Krishnan,6706,39,https://www.semanticscholar.org/author/2185900,ok
+2026-11-23,yejin-choi,Yejin Choi,1380,13,https://www.semanticscholar.org/author/2358193730,ok
+2026-11-23,yoky-matsuoka,Yoky Matsuoka,4107,34,https://www.semanticscholar.org/author/1723726,ok
+2026-11-23,yolanda-gil,Yolanda Gil,19888,65,https://www.semanticscholar.org/author/145526918,ok
